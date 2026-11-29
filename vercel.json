@@ -1,1 +1,1 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","functions":{"api/index.js":{"maxDuration":10}},"regions":["iad1"]}
+{"$schema":"https://openapi.vercel.sh/vercel.json","functions":{"api/index.js":{"maxDuration":300}},"regions":["iad1"]}
